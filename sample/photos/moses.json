@@ -1,0 +1,28 @@
+{
+  "photos": [
+    {
+      "src": "/animals/moses/1",
+      "width": 1600,
+      "height": 1044
+    },
+    {
+      "src": "/animals/moses/2",
+      "width": 1600,
+      "height": 1920
+    },
+    {
+      "src": "/animals/moses/3",
+      "width": 1600,
+      "height": 2400
+    }
+  ],
+  "cutout": {
+    "src": "/animals/moses/cutout",
+    "ratio": 1.27
+  },
+  "face": {
+    "src": "/animals/moses/face.webp",
+    "ratio": 1.3043,
+    "share": 0.2725
+  }
+}

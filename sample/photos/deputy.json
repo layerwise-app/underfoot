@@ -1,0 +1,28 @@
+{
+  "photos": [
+    {
+      "src": "/animals/deputy/1",
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/animals/deputy/2",
+      "width": 1600,
+      "height": 1455
+    },
+    {
+      "src": "/animals/deputy/3",
+      "width": 1600,
+      "height": 1514
+    }
+  ],
+  "cutout": {
+    "src": "/animals/deputy/cutout",
+    "ratio": 1.0892
+  },
+  "face": {
+    "src": "/animals/deputy/face.webp",
+    "ratio": 1.5457,
+    "share": 0.36
+  }
+}

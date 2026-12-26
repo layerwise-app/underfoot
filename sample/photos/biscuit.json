@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/biscuit/1",
+      "width": 1498,
+      "height": 1201
+    }
+  ],
+  "cutout": {
+    "src": "/animals/biscuit/cutout",
+    "ratio": 1.0936
+  },
+  "face": {
+    "src": "/animals/biscuit/face.webp",
+    "ratio": 0.7234,
+    "share": 0.51
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/casserole/1",
+      "width": 1600,
+      "height": 1043
+    }
+  ],
+  "cutout": {
+    "src": "/animals/casserole/cutout",
+    "ratio": 1.3672
+  },
+  "face": {
+    "src": "/animals/casserole/face.webp",
+    "ratio": 1.2576,
+    "share": 0.296
+  }
+}

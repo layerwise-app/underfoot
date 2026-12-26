@@ -1,0 +1,23 @@
+{
+  "photos": [
+    {
+      "src": "/animals/zip/1",
+      "width": 1600,
+      "height": 2492
+    },
+    {
+      "src": "/animals/zip/2",
+      "width": 1600,
+      "height": 2146
+    }
+  ],
+  "cutout": {
+    "src": "/animals/zip/cutout",
+    "ratio": 0.7476
+  },
+  "face": {
+    "src": "/animals/zip/face.webp",
+    "ratio": 0.9555,
+    "share": 0.48
+  }
+}

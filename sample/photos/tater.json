@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/tater/1",
+      "width": 1600,
+      "height": 1068
+    }
+  ],
+  "cutout": {
+    "src": "/animals/tater/cutout",
+    "ratio": 1.3172
+  },
+  "face": {
+    "src": "/animals/tater/face.webp",
+    "ratio": 0.8711,
+    "share": 0.38
+  }
+}

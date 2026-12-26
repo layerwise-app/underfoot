@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/linda/1",
+      "width": 1600,
+      "height": 1207
+    }
+  ],
+  "cutout": {
+    "src": "/animals/linda/cutout",
+    "ratio": 1.1234
+  },
+  "face": {
+    "src": "/animals/linda/face.webp",
+    "ratio": 0.615,
+    "share": 0.36
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/ranger/1",
+      "width": 1542,
+      "height": 2048
+    }
+  ],
+  "cutout": {
+    "src": "/animals/ranger/cutout",
+    "ratio": 0.6233
+  },
+  "face": {
+    "src": "/animals/ranger/face.webp",
+    "ratio": 0.7918,
+    "share": 0.4
+  }
+}

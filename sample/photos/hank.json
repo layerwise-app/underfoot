@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/hank/1",
+      "width": 1600,
+      "height": 1684
+    }
+  ],
+  "cutout": {
+    "src": "/animals/hank/cutout",
+    "ratio": 0.6912
+  },
+  "face": {
+    "src": "/animals/hank/face.webp",
+    "ratio": 0.829,
+    "share": 0.55
+  }
+}

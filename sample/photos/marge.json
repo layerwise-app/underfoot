@@ -1,0 +1,28 @@
+{
+  "photos": [
+    {
+      "src": "/animals/marge/1",
+      "width": 1459,
+      "height": 1201
+    },
+    {
+      "src": "/animals/marge/2",
+      "width": 1600,
+      "height": 1451
+    },
+    {
+      "src": "/animals/marge/3",
+      "width": 1600,
+      "height": 1741
+    }
+  ],
+  "cutout": {
+    "src": "/animals/marge/cutout",
+    "ratio": 0.96
+  },
+  "face": {
+    "src": "/animals/marge/face.webp",
+    "ratio": 1.2549,
+    "share": 0.4
+  }
+}

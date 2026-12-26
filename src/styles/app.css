@@ -2,6 +2,8 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import './design-system.css';
+@import './site.css';
+@import './staff.css';
 
 @custom-variant dark (&:is(.dark *));
 
@@ -14,7 +16,7 @@
     border-color: var(--color-gray-200, currentcolor);
   }
   * {
-    @apply border-border outline-ring/50;
+    @apply border-border;
   }
   body {
     @apply bg-background text-foreground;
@@ -37,11 +39,7 @@
 
 @layer base {
   html {
-    color-scheme: light dark;
-  }
-
-  .using-mouse * {
-    outline: none !important;
+    color-scheme: light;
   }
 }
 
@@ -137,4 +135,33 @@
   --radius-2xl: calc(var(--radius) * 1.8);
   --radius-3xl: calc(var(--radius) * 2.2);
   --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+/* The shadcn/ui components in src/components/ui take their colors, type, and
+ * square corners from the tokens. This gives them the same boards and 2 px
+ * lines as the rest of the site. */
+[data-slot='button'] {
+  min-height: 44px;
+  padding-inline: 18px;
+  border: 2px solid var(--ink);
+  font-weight: 700;
+}
+[data-slot='button']:disabled {
+  opacity: 1;
+  background: #e4dccb;
+  color: var(--soft);
+  border-color: var(--soft);
+}
+[data-slot='input'],
+[data-slot='textarea'],
+[data-slot='select-trigger'] {
+  min-height: 48px;
+  border: 2px solid var(--ink);
+  background: #fff;
+}
+[data-slot='card-title'],
+[data-slot='dialog-title'],
+[data-slot='sheet-title'] {
+  font-family: var(--names);
+  font-weight: 400;
 }

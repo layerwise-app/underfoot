@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/dolly/1",
+      "width": 1600,
+      "height": 1364
+    }
+  ],
+  "cutout": {
+    "src": "/animals/dolly/cutout",
+    "ratio": 0.9716
+  },
+  "face": {
+    "src": "/animals/dolly/face.webp",
+    "ratio": 1.3302,
+    "share": 0.52
+  }
+}

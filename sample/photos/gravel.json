@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/gravel/1",
+      "width": 1600,
+      "height": 1012
+    }
+  ],
+  "cutout": {
+    "src": "/animals/gravel/cutout",
+    "ratio": 1.5422
+  },
+  "face": {
+    "src": "/animals/gravel/face.webp",
+    "ratio": 0.8506,
+    "share": 0.57
+  }
+}

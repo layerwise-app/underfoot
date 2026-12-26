@@ -1,25 +1,26 @@
-import { Link } from '@tanstack/react-router'
+import { Link } from '@tanstack/react-router';
+import { THINGS } from '~/domain/size';
+import { Page } from './site/Shell';
 
-export function NotFound({ children }: { children?: any }) {
+export function NotFound() {
   return (
-    <div className="space-y-2 p-2">
-      <div className="text-gray-600 dark:text-gray-400">
-        {children || <p>The page you are looking for does not exist.</p>}
-      </div>
-      <p className="flex items-center gap-2 flex-wrap">
-        <button
-          onClick={() => window.history.back()}
-          className="bg-emerald-500 text-white px-2 py-1 rounded-sm uppercase font-black text-sm"
-        >
-          Go back
-        </button>
-        <Link
-          to="/"
-          className="bg-cyan-600 text-white px-2 py-1 rounded-sm uppercase font-black text-sm"
-        >
-          Start Over
-        </Link>
-      </p>
-    </div>
-  )
+    <Page wall>
+      <section className='wall wrap' style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'flex-end', gap: 30, paddingTop: 40, minHeight: 'calc(66svh)' }}>
+        <div style={{ flex: '1 1 340px', paddingBottom: 44 }}>
+          <h1 className='name' style={{ fontSize: 'clamp(3.4rem, 11vw, 10rem)', margin: '0 0 0.24em' }}>
+            Nobody here.
+          </h1>
+          <p className='lead' style={{ maxWidth: '26em' }}>
+            This page doesn’t exist, or it moved out. The animals are where they always are.
+          </p>
+          <p style={{ margin: 0 }}>
+            <Link to='/animals' className='btn'>
+              See the animals
+            </Link>
+          </p>
+        </div>
+        <img src={THINGS.boots.src} alt='A pair of empty work boots' width={250} height={298} style={{ display: 'block' }} />
+      </section>
+    </Page>
+  );
 }

@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/pudding/1",
+      "width": 1600,
+      "height": 1566
+    }
+  ],
+  "cutout": {
+    "src": "/animals/pudding/cutout",
+    "ratio": 0.389
+  },
+  "face": {
+    "src": "/animals/pudding/face.webp",
+    "ratio": 1.1371,
+    "share": 0.34
+  }
+}

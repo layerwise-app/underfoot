@@ -1,13 +1,15 @@
 import { createFileRoute } from '@tanstack/react-router';
 import { sitemapPaths, siteUrl } from '~/lib/site';
+import { makeCtx } from '~/server/context';
+import { sitemapSlugs } from '~/server/public';
 
-// Lists `sitemapPaths`. Pages built from data, like one per product, can be
-// added here by querying the database for their paths.
+// Lists `sitemapPaths` and 1 page for each animal, also those who went home.
 export const Route = createFileRoute('/sitemap.xml')({
   server: {
     handlers: {
-      GET: () => {
-        const urls = sitemapPaths
+      GET: async ({ request }) => {
+        const slugs = await sitemapSlugs(makeCtx(request));
+        const urls = [...sitemapPaths, ...slugs.map((slug) => `/animals/${slug}`)]
           .map((path) => `  <url><loc>${escapeXml(siteUrl(path))}</loc></url>`)
           .join('\n');
         return new Response(

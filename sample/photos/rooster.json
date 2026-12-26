@@ -1,0 +1,18 @@
+{
+  "photos": [
+    {
+      "src": "/animals/rooster/1",
+      "width": 1600,
+      "height": 1067
+    }
+  ],
+  "cutout": {
+    "src": "/animals/rooster/cutout",
+    "ratio": 1.5125
+  },
+  "face": {
+    "src": "/animals/rooster/face.webp",
+    "ratio": 1.0036,
+    "share": 0.4
+  }
+}
