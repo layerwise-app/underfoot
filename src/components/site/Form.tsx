@@ -1,4 +1,4 @@
-import { useNavigate } from '@tanstack/react-router';
+import { useNavigate, useRouter } from '@tanstack/react-router';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { shelter } from '~/shelter.config';
 import { clock, fullDate } from '~/domain/dates';
@@ -97,6 +97,7 @@ export function SendForm({
   onSent?: (to: string) => void;
 }) {
   const navigate = useNavigate();
+  const router = useRouter();
   const [busy, setBusy] = useState(false);
   const [problems, setProblems] = useState<Problems>({});
   const [message, setMessage] = useState('');
@@ -129,6 +130,8 @@ export function SendForm({
     setProblems({});
     onSent?.(answer.to);
     await navigate({ href: answer.to });
+    // The answer often leads back to the same page, which keeps its old data.
+    await router.invalidate();
   };
   return (
     <form method='post' action={`/send/${what}`} className={className} onSubmit={send} noValidate={scripted}>
